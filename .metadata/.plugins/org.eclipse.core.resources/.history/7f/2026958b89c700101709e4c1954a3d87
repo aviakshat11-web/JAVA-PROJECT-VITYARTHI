@@ -1,0 +1,5 @@
+package com.taskmgr.dao;
+
+public class Menu {
+
+}
